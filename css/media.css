@@ -1,0 +1,129 @@
+@media screen and (max-width:1168px) {
+    .fs-60{
+        font-size: 44px;
+    }
+    #Home p::after{
+    font-size: 44px;;
+}
+#Services .container{
+    width: 95%;
+}
+#Works .container{
+    width: 95%;
+}
+.fs-1{
+    font-size: 40px !important;
+}
+  nav ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    #Services .container{
+        width: 80%;
+    }
+#CLients .container{
+    width: 80%;
+}
+#Contact .container{
+    width: 95%;
+}
+.fs-1{
+    font-size: 40px !important;
+}
+  nav ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+    }
+}
+
+
+@media screen and (max-width: 776px) {
+    .fs-60{
+        font-size: 30px;
+    }
+    #Home p::after{
+    font-size: 30px;;
+}
+#About .container{
+    width: 95%;
+}
+#CLients .container{
+    width: 95%;
+}
+
+#Works .container{
+    width: 98%;
+}
+#Team .container{
+    width: 99%;
+}
+#Contact .container{
+    width: 99%;
+}
+.fs-1{
+    font-size: 40px !important;
+}
+  nav ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+    }
+     #Services .container{
+        width: 95%;
+    }
+}
+
+
+@media (min-width: 576px) {
+    .container, .container-sm {
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 576px){
+    nav ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+    }
+    #Home .container{
+        width: 90%;
+        margin-inline: auto;
+    }
+    #Home p{
+        width: 100%;
+        margin: auto;
+    }
+    #Clients .container{
+        width: 97%;
+    }
+    .row>*{
+        margin-top: 40px;
+    }
+    .ww{
+        padding-block: 0 !important;
+    }
+    .k .e{
+        margin-top: 18px !important;
+
+}
+#Team .mb-5{
+    margin-bottom: 0 !important;
+}
+
+.fs-1{
+    font-size: 40px !important;
+}
+.nav-tabs{
+    margin-left: 30px;
+}
+}

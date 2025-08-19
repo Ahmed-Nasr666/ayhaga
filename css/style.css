@@ -1,0 +1,558 @@
+
+.container{
+  width: 75%;
+  margin-inline: auto;
+}
+h1,h2,h3,h4,h5,h6{
+  font-family: "Montserrat", sans-serif;
+}
+p{
+  font-family: "Poppins", sans-serif;
+}
+#Home{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.659)) , url(../imgs/bg.jpg);
+    background-size: cover;
+}
+#Home p::after{
+    content: '|';
+    font-size: 60px;
+    font-weight: 400;
+    animation: trans 10s infinite;
+}
+ 
+@keyframes trans {
+      0%{
+        content: '|';
+      }
+      2%{
+        content: 'L|';
+      }
+      4%{
+        content: 'La|';
+      }
+      6%{
+        content: 'Lar|';
+      }
+      8%{
+        content: 'Larr|';
+      }
+      10%{
+        content: 'Larry|';
+      }
+      12%{
+        content: 'Larry D|';
+      }
+      14%{
+        content: 'Larry Da|';
+      }
+      16%{
+        content: 'Larry Dan|';
+      }
+      18%{
+        content: 'Larry Dani|';
+      }
+      20%{
+        content: 'Larry Danie|';
+      }
+      22%{
+        content: 'Larry Daniel|';
+      }
+      24%{
+        content: 'Larry Daniels|';
+      }
+      26%{
+        content: 'Larry Daniel|';
+      }
+      28%{
+        content: 'Larry Danie|';
+      }
+      30%{
+        content: 'Larry Dani|';
+      }
+      32%{
+        content: 'Larry Dan|';
+      }
+      34%{
+        content: 'Larry Da|';
+      }
+      36%{
+        content: 'Larry D|';
+      }
+      38%{
+        content: 'Larry|';
+      }
+      40%{
+        content: 'Larr|';
+      }
+      42%{
+        content: 'Lar|';
+      }
+      44%{
+         content: 'La|';
+      }
+      46%{
+        content: 'L|';
+      }
+      48%{
+        content: '|';
+      }
+      50%{
+        content: 'D|';
+      }
+      52%{
+        content: 'De|';
+      }
+      54%{
+        content: 'Dev|';
+      }
+      56%{
+        content: 'Deve|';
+      }
+      58%{
+        content: 'Devel|';
+      }
+      60%{
+        content: 'Develo|';
+      }
+      62%{
+        content: 'Develop|';
+      }
+      64%{
+        content: 'Develope|';
+      }
+      68%{
+        content: 'Developer|';
+      }
+      70%{
+        content: 'Develope|';
+      }
+      72%{
+        content: 'Develop|';
+      }
+      74%{
+        content: 'Develo|';
+      }
+      76%{
+        content: 'Devel|';
+      }
+      78%{
+       content: 'Deve|';
+      }
+      80%{
+        content: 'Dev|';
+      }
+      82%{
+         content: 'De|';
+      }
+      83%{
+         content: 'D|';
+      }
+      84%{
+         content: '|';
+      }
+      85%{
+        content: 'D|';
+      }
+      86%{
+        content: 'De|';
+      }
+      87%{
+        content: 'Des|';
+      }
+      88%{
+        content: 'Desi|';
+      }
+      89%{
+        content: 'Desig|';
+      }
+      90%{
+        content: 'Design|';
+      }
+      91%{
+        content: 'Designe|';
+      }
+      92%{
+        content: 'Designer|';
+      }
+      93%{
+        content: 'Designe|';
+      }
+      94%{
+        content: 'Design|';
+      }
+      95%{
+        content: 'Desig|';
+      }
+      96%{
+        content: 'Desi|';
+      }
+      97%{                                         
+        content: 'Des|';
+      }
+      98%{                                                                     
+        content: 'De|';
+      }
+      99%{
+        content: 'D|';
+      }
+      100%{
+       content: '|';
+      }
+    }
+.w-15{
+    width: 15%;
+}
+.ic1{
+    background-color: rgba(0, 0, 0, 0.403);
+    width: 37px;
+    height: 37px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.ic1 i{
+    font-size: 14px;
+}
+.fs-50{
+    font-size: 50px;
+}
+.fw-800{
+    font-weight: 800;
+}
+.fw-200{
+    font-weight: 200;
+}
+.fs-60{
+    font-size: 60px;
+}
+.fs-15{
+  font-size: 15px;
+}
+.myp5{
+  width: 635px;
+}
+.progress-bar{
+  background-color: black;
+}
+.progress, .progress-stacked{
+  height: 25px;
+  box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.212) inset;
+}
+.n:hover{
+  background-color: white;
+  color: black;
+}
+.fs-14{
+  font-size: 14px;
+}
+.w-24{
+  width: 24%;
+}
+.w-22{
+  width: 22%;
+}
+.w-95{
+  width: 95%;
+}
+.dot1{
+  padding: 5px;
+  width: 80%;
+  height: 100%;
+  border-left-width: 4px;
+  border-bottom-width: 4px;
+  border-left-color: rgba(128, 128, 128, 0.123);
+  border-bottom-color: rgba(128, 128, 128, 0.149);
+  border-left-style: dotted;
+  border-bottom-style: dotted;
+  
+  position: absolute;
+  top: 5%;
+  left: -25px;
+}
+.dot2{
+  padding: 5px;
+  width: 100%;
+  height: 100%;
+  border-left-width: 4px;
+  border-bottom-width: 4px;
+border-left-color: rgba(128, 128, 128, 0.123);
+  border-bottom-color: rgba(128, 128, 128, 0.149);
+  border-left-style: dotted;
+  border-bottom-style: dotted;
+}
+.dot3{
+  width: 100%;
+  height: 100%;
+  border-left-width: 4px;
+  border-bottom-width: 4px;
+  border-left-color: rgba(128, 128, 128, 0.123);
+  border-bottom-color: rgba(128, 128, 128, 0.149);
+  border-left-style: dotted;
+  border-bottom-style: dotted;
+}
+.fw-900{
+  font-weight: 900;
+}
+.myp{
+  width: 550px;
+}
+.w-80{
+  width: 85%;
+}
+#Services .content{
+  box-shadow: 0px 3px 2px rgba(0, 0, 0, 0.082);
+}
+.qq .ic{
+  width: 70px;
+  height: 70px;
+  background-color: rgba(128, 128, 128, 0.151);
+  border-radius: 50%;
+  transition: all 0.5s;
+}
+.qq i{
+  transition: all 0.5s;
+}
+.qq:hover .ic{
+  background-color: black;
+}
+.qq:hover i{
+  color: white;
+}
+#Works .content{
+  position: relative;
+  overflow: hidden;
+}
+.content .layer{
+  width: 97.5%;
+  height: 97.5%;
+  background-color: rgb(255, 255, 255);
+  position: absolute;
+  top:6%;
+  left:1.25%;
+  opacity: 0;
+  transition: all 0.5s;
+}
+.content:hover .layer{
+  opacity: 1;
+  top: 1.25%
+}
+.content .kalam2 h6 {
+  position: relative;
+  top: -3%;
+  opacity: 0;
+  transition: all 0.7s;
+}
+.content .kalam2 .ics2 {
+  position: relative;
+  top: 3%;
+  opacity: 0;
+  transition: all 0.7s;
+}
+
+.content:hover .kalam2 h6{
+  opacity: 1;
+  top: 0%;
+}
+.content:hover .kalam2 .ics2{
+  opacity: 1;
+  top: 0%;
+}
+
+
+.ics2 .ic2{
+  width: 28px;
+  height: 28px;
+  background-color: black;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.ic2 i{
+  color: white;
+  font-size: 12px;
+  transition: all 0.3s;
+}
+.ic2:hover i{
+  color: black;
+}
+.ic2:hover{
+  background-color: white;
+  border: 1px solid black;
+}
+.nav-tabs{
+  border-bottom-width: 0;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+.nav-tabs .nav-link{
+  border-width: 0;
+}
+.nav-link{
+  color: black;
+  font-weight: 700;
+  font-size: 17px;
+  padding: 0;
+  margin-right: 30px;
+}
+.nav-link:focus, .nav-link:hover{
+  color: black;
+}
+ .nav-tabs .nav-link{
+  position: relative;
+ }
+ .nav-tabs .nav-link::after{
+  content: '';
+  width: 0%;
+  height: 2.5px;
+  background-color: black;
+  color: black;
+  position: absolute;
+  top: 100%;
+  left: 0%;
+}
+ .nav-tabs .nav-link.active::after{
+  width: 90%;
+  transition: all 0.4s;
+ }
+ .my{
+  width: 90px;
+ }
+ .myp3{
+  width: 1000px;
+ }
+ .carousel-indicators{
+  bottom: -45px;
+ }
+ .carousel-indicators [data-bs-target]{
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.403);
+  margin-right: 10px;
+ }
+ #Clients{
+  padding-bottom: 80px;
+ }
+ .rot{
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+ }
+ .rot .layer{
+  width: 50%;
+  height: 50%;
+  background-color: white;
+  position: absolute;
+  top: 25%;
+  left: 25%;
+  opacity: 0;
+  transition: all 0.6s;
+ }
+ .rot i{
+  transition: all 0.6s;
+ }
+ .card:hover .layer{
+  opacity: 1;
+  transform: rotateY(180deg);
+  width: 97.5%;
+  height: 97.5%;
+  top: 1.25%;
+  left:1.25%;
+ }
+ .rot img{
+  transition: all 0.6s;
+ }
+ .rot:hover img{
+  transform: scale(1.2,1.2);
+ }
+ .card:hover i{
+  transform: rotateY(180deg);
+ }
+
+ .ics4 .ic4{
+  background-color: black;
+  margin-right: 10px;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  transition: all 0.3s;
+  cursor: pointer;
+
+ }
+ .card:hover .ic4{
+  width: 35px;
+  height: 35px;
+ }
+ .ic4:hover{
+  background-color: white;
+  border: 1px solid black;
+ }
+ .ic4:hover i{
+  color: black;
+  font-size: 15px;
+ }
+ .ic4 i{
+  color: white;
+  transition: all 0.3s;
+ }
+ .ww .ic{
+  width: 65px;
+  height: 65px;
+  background-color: rgba(128, 128, 128, 0.151);
+  border-radius: 50%;
+  transition: all 0.5s;
+}
+.ww i{
+  transition: all 0.5s;
+}
+.ww:hover .ic{
+  background-color: black;
+}
+.ww:hover i{
+  color: white;
+}
+.form-control:focus{
+  border: 0;
+  box-shadow: 0px 0px 0px ;
+  background-color: rgba(128, 128, 128, 0.134);
+}
+.form-control{
+  background-color: rgba(128, 128, 128, 0.134);
+  border: 0;
+}
+.fs-18{
+    font-size: 18px;
+  }
+  .navbar-toggler-icon{
+    background-color: white;
+    width: 32px;
+    height: 30px;
+  }
+  .navbar-nav .nav-link {
+  position: relative;
+  padding: 5px 0;
+  overflow: hidden;
+}
+
+.navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: black;
+  transition: all 0.3s;
+}
+@media (min-width: 992px) {
+    .navbar-expand-lg .navbar-nav .nav-link {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+.navbar-nav .nav-link.active::after {
+  width: 100%;
+}
+    .w-90{
+      width: 90%;
+    }
